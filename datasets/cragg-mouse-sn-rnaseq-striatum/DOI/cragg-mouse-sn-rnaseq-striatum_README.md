@@ -12,7 +12,7 @@ This dataset includes single-nucleus RNA sequencing (snRNA-seq) data derived fro
 	* 10–11 weeks of age: Early stage, pre-symptomatic or mildly affected, and  
 	* 15–18 weeks of age: Late stage, with clear motor deficits and advanced degeneration.   This snRNA-seq dataset enables in-depth analysis of transcriptomic alterations across distinct PD etiologies and stages.
 
-This v2.0 Dataset reflects fixing some metadata encoding erros and replace corrupted fastqs.
+This v2.0 Dataset reflects fixing some metadata encoding errors and replace corrupted fastqs.
 
 
 **Authors:**
